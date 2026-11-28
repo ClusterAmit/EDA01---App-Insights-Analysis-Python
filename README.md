@@ -75,8 +75,6 @@ app-insights-analysis/
 └── README.md
 ```
 
-The CSV is not included in this repository by default. Add it to the project folder if you are permitted to redistribute it, or download it from the dataset source and keep it locally.
-
 ## Analysis and Questions Covered
 
 The notebook is organized into three difficulty levels.
