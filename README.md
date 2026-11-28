@@ -71,7 +71,7 @@ A suggested GitHub repository structure is:
 app-insights-analysis/
 │
 ├── eda01-app-insights-analysis-python.ipynb
-├── googleplaystore_cleaned.csv   # Add the dataset separately if permitted
+├── googleplaystore_cleaned.csv   
 └── README.md
 ```
 
